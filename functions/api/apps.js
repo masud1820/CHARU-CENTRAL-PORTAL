@@ -11,8 +11,8 @@ const SERVICES = [
   },
   {
     appId: "voice-ai",
-    serviceId: "srv-dclf6k2fngtc73c76f6g",
-    keyName: "RENDER_API_KEY_MASUD",
+    serviceId: "srv-dcpboet6e07s73ddrf8g",
+    keyName: "RENDER_API_KEY_CHARU",
   },
 ];
 
